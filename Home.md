@@ -7,7 +7,7 @@ Welcome to the LOKALEIKUR wiki!
 - Var einn í hópi
 
 ### GDD skjal
-- Sjá repo
+- https://github.com/KyplerEspiritu/FORR2GL05DU/blob/master/Verkefni%204/GameDesignDocument%20-%20Kypler.docx?raw=true
 
 ### Heimildir
 - https://unity3d.com/learn/tutorials/s/2d-ufo-tutorial
